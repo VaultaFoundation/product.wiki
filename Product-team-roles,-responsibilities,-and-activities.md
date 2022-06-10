@@ -19,4 +19,4 @@
 * Core Protocol team Product Ownership
 * Feedback collection
 * Stakeholder management
-* RFP Authoring support
+* RFP Authoring support - depending on capacity, product may support the authoring of certain RFPs. Naturally, backlog refinement will occasionally give way to bodies of work worth compiling and authoring as RFP instead of dedicating time from the Core ENF Dev team.
