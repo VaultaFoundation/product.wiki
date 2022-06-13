@@ -17,6 +17,10 @@
 ### Chat - Telegram
 * Public channels are typically better than DMs
 ### Meetings - Zoom
+* Try to evaluate whether the meeting can be accomplished via thread
+* Breakout rooms are a great way to work asynchronously on brainstorms in smaller groups
+* Small talk rocks
+* Share screen to give context
 ### Design and process mapping - Figma
 ### Basically everything else - Github
 * Open is better than closed
