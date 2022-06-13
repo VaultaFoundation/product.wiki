@@ -15,9 +15,9 @@
 
 ## Team tools
 * Telegram - chat
-** Public channels are typically better than DMs
+    * Public channels are typically better than DMs
 * Figma - Design and process mapping
-* Github - basically everything else
+    * Github - basically everything else
 ** Open is better than closed
 
 
