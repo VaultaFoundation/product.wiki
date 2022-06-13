@@ -13,6 +13,14 @@
 #### ENF Grant Framework
 #### Pomelo
 
+## Team tools
+* Telegram - chat
+** Public channels are typically better than DMs
+* Figma - Design and process mapping
+* Github - basically everything else
+** Open is better than closed
+
+
 ## Product responsibilities
 ### High-level repsonsibilities
 * Roadmap maintenance
