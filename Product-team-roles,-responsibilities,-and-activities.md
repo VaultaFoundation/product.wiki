@@ -19,6 +19,14 @@
 * Figma - Design and process mapping
 * Github - basically everything else
     * Open is better than closed
+    * Careful about generating noise
+        * Only comment if you have something to add to the disucssion
+        * Avoid drive-by opinions
+        * Provide context
+    * Use URLs as much as possible or #-based links to other issues!
+        * Cross referencing reinforces organic collaboration
+        * Having accurate links to all supporting materials provide maximum context
+        * Easier to come back to rich documentation than just pieces
 
 
 ## Product responsibilities
