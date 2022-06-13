@@ -14,23 +14,24 @@
 #### Pomelo
 
 ## Team tools
-* Telegram - chat
-    * Public channels are typically better than DMs
-* Figma - Design and process mapping
-* Github - basically everything else
-    * Open is better than closed
-    * Careful about generating noise
-        * Only comment if you have something to add to the disucssion
-        * Avoid drive-by opinions
-        * Provide context
-    * Use URLs as much as possible or #-based links to other issues!
-        * Cross referencing reinforces organic collaboration
-        * Having accurate links to all supporting materials provide maximum context
-        * Easier to come back to rich documentation than just pieces
+### Chat - Telegram
+* Public channels are typically better than DMs
+### Meetings - Zoom
+### Design and process mapping - Figma
+### Basically everything else - Github
+* Open is better than closed
+* Careful about generating noise
+    * Only comment if you have something to add to the disucssion
+    * Avoid drive-by opinions
+    * Provide context
+* Use URLs as much as possible or #-based links to other issues!
+    * Cross referencing reinforces organic collaboration
+    * Having accurate links to all supporting materials provide maximum context
+    * Easier to come back to rich documentation than just pieces
 
 
 ## Product responsibilities
-### High-level repsonsibilities
+### High-level responsibilities
 * Roadmap maintenance
 * Core Protocol team Product Ownership
 * Feedback collection
