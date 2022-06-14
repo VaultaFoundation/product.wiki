@@ -6,6 +6,9 @@
 
 # Team segments
 ## Internal
+### Product
+### Engineering
+### Delivery management
 ## External
 ### Coalition
 ### OCI
